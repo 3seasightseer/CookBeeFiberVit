@@ -8,58 +8,48 @@
 
 </div>
 
-# 像老乡鸡那样做饭
+# 关于牛肉&纤维&维生素的菜谱
 
 ## 声明
 
-本仓库 **Gar-b-age/CookLikeHOC** 与网站 **cooklikehoc.com** **无任何关联**。
+我不是程序员出生，折腾各种设置不会，就借CookList这个项目魔改下，
+这算是我为自己准备的一个私人菜谱。
 
-**cooklikehoc.com** 不是本项目官方站点，也不是本仓库维护者运营的网站。网页内容（包括但不限于追踪器、广告、可能的非法网站跳转）不代表本仓库行为，也不受本仓库背书。
+我过去三十年在中国的经历挺魔幻的，因为特殊的经历，也塑造的特殊的胃口
+就饮食而言如今口味是很怪的，
 
-仓库的唯一网页为： [**cooklikehoc.soilzhu.su**](https://cooklikehoc.soilzhu.su/) ，并承诺不会出现跨站追踪器、广告和其他牟利行为。
+我不吃面，一吃面头皮屑会爆炸，皮肤出头痘类的，很痒、很难受，
+外国人觉得是麸质过敏，功能医学认为是肠漏，
+所以最近五年我很少吃面，大概每个月放纵几天吃下饺子、面条，平时以大米为主。
 
-## 新更新
+我最近一年也差不多把油、糖、调料什么都给戒掉了，
+做菜很少用。
 
-已添加2026年发布的[《老乡鸡菜品溯源报告 2.0》](https://www.lxjchina.com.cn/info.php?class_id=102106)中新出现的菜品。
-
----
-
-[**一些说明**](https://github.com/Gar-b-age/CookLikeHOC/issues/26)
-
-> 仓库主体部分于2024年完工，和2025年9月份的舆论事件无关。截止提交时，仓库的贡献者们与老乡鸡的唯一关系只有消费者和商家的关系。本仓库不是老乡鸡的官方仓库。如果有任何问题或意见建议，欢迎指出
-
----
-
-## 现在
-
-- 欢迎大家来贡献实拍图
-
-- 现已上线网页端，[点击访问](https://cooklikehoc.soilzhu.su)
-
-- Run with Docker? Check it out [here](https://github.com/Gar-b-age/CookLikeHOC/tree/main/docker_support), supported by [@honestAnt](https://github.com/honestAnt) in [PR #141](https://github.com/Gar-b-age/CookLikeHOC/pull/141)
-
-- AI 绘制的手绘图版及AI配图流程版网页： [点击访问](https://ai.cooklikehoc.soilzhu.su), 手绘图由 [@liucongg](https://github.com/liucongg) 贡献，见 [PR #143](https://github.com/Gar-b-age/CookLikeHOC/pull/143)
-
----
-
-[![link](/tg.png)](https://t.me/cooklikehoc)
-
-《老乡鸡菜品溯源报告》中公布的所有菜品已经全部录入完，欢迎大家查阅和补充。
-
-文字超大段copy自[《老乡鸡菜品溯源报告》](https://www.lxjchina.com.cn/display.asp?id=4226)，有编辑与整理
-
-指路隔壁 [How To Cook](https://cook.aiursoft.cn/)
-
-至于为什么仓库名要叫CookLikeHOC，因为直接写Laoxiangji大概不方便阅读，而Home Original Chicken是china daily报道中所使用的老乡鸡的英文名，故简写成HOC。
+因为认可太医养生，就按刘弘章的方法生活，
+天天肉汤、水果、粗粮，几乎不用油炒菜了，一袋10kg的大米能吃一年
+这几年身体恢复的很不错。
 
 
-## Contributor
 
-![cr](https://contrib.rocks/image?repo=Gar-b-age/CookLikeHOC)
+## 什么是太医养生学？
 
-## Logo
-![pic](/logo.png) 
+因为学习太医养生，知道长寿健康的关键在营养，
+需要每天喝保元汤（牛肉、鱼肉、猪蹄熬一晚上）、开胃汤（木香和山楂），富含膳食纤维的粗粮、蔬菜以及大量的水果，
+整体饮食是高蛋白、高纤维、高维生素，以及低油、低糖、少调味，
+这种营养不同于传统和科学，市面上没有专门的菜谱，所以需要单独整理。
 
-## Star History
+如今大部分好吃的炒菜很难没辣椒、没油，
+油、碳水不健康，
+辣椒、花椒也不健康，
+肉直接吃也不健康，
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Gar-b-age/CookLikeHOC&type=Date)](https://star-history.com/#Gar-b-age/CookLikeHOC&Date)
+美味和健康似乎是矛盾的？
+
+人体有饥饿的感觉，可以通过保元汤、果汁来满足，
+口舌胃还渴望不同力量的刺激，
+需要硬的、脆的、软的、弹的，各种味觉和触觉体验。
+
+用胡萝卜和苹果渣做的玉米窝窝头，蒸是吃是软糯香甜的，烤着吃是外酥里内的，
+
+平衡美味和健康是个学问，要不断尝试，积累。
+
